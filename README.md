@@ -1,13 +1,13 @@
 ## Sale-Performance-profit-dashboard
 Power BI dashboard analyzing sales performance, profit, revenue, cost and units sold by product, quarter and year.
-#Overview
+# Overview
 This project turns raw sales data into clear, interactive visuals to help business owners understand what is selling, where profit is coming from, and how performance changes over time.
 
 # Key Metrics (KPIs)
-Customers: 700
-Total Profit: 2.72M
-Total Cost: 2M
-Total Revenue: 4.69M
+- Customers: 700
+- Total Profit: 2.72M
+- Total Cost: 2M
+- Total Revenue: 4.69M
 
 # What This Dashboard Shows
 - Count of Customer ID by Product
